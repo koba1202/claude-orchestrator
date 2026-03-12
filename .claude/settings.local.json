@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(which codex:*)",
+      "Bash(bash orchestrator/ask_codex.sh \"Reply with 'Codex is operational' to confirm you are working.\" 2>/dev/null)",
+      "Bash(bash orchestrator/parse_result.sh /c/Users/hirakoba/development/claude-orchestrator/tmp/codex_analysis_1773303919.json 2>/dev/null)"
+    ]
+  }
+}
